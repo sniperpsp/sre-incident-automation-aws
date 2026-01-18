@@ -1,0 +1,26 @@
+{
+    "incident_id": "inc-20260118-103045",
+    "timestamp": 1737205825,
+    "alarm_name": "techops-sre-lab-app-error-rate-alarm",
+    "alarm_description": "This metric monitors application error rate",
+    "service_name": "app",
+    "metric_name": "ErrorCount",
+    "metric_namespace": "TechOpsLab/Application",
+    "threshold": 5,
+    "current_value": 12,
+    "state": "ALARM",
+    "state_reason": "Threshold Crossed: 1 datapoint [12.0 (18/01/26 10:30:00)] was greater than the threshold (5.0).",
+    "region": "us-east-1",
+    "account_id": "123456789012",
+    "alarm_arn": "arn:aws:cloudwatch:us-east-1:123456789012:alarm:techops-sre-lab-app-error-rate-alarm",
+    "trigger": {
+        "metric_name": "ErrorCount",
+        "namespace": "TechOpsLab/Application",
+        "statistic": "Sum",
+        "period": 300,
+        "evaluation_periods": 1,
+        "comparison_operator": "GreaterThanThreshold"
+    },
+    "log_group": "/aws/ec2/techops-sre-lab-app",
+    "log_stream": "application"
+}
